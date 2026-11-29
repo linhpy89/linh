@@ -74,8 +74,8 @@
           ]
         },
         {
-          "id": "CO LA TV-183000",
-          "name": "⚽ 18:30 | Borussia Dortmund vs Bayer 04 Leverkusen",
+          "id": "CO LA TV-200000",
+          "name": "⚽ 20:00 | Real Sociedad vs Sevilla FC",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -83,7 +83,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/bbfacbdbe67705172c6414d7e9c21b58.png!w80",
+            "url": "https://img.cltvap.cc/football/team/579db6e95905545973035e6eab8df2cd.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -97,15 +97,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-183000",
+              "id": "CO LA TV-200000",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-183000",
-                  "name": "18:30 | Borussia Dortmund vs Bayer 04 Leverkusen",
+                  "id": "CO LA TV-200000",
+                  "name": "20:00 | Real Sociedad vs Sevilla FC",
                   "streams": [
                     {
-                      "id": "CO LA TV-183000",
+                      "id": "CO LA TV-200000",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -113,7 +113,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/07428422.m3u8"
+                          "url": "https://live05.wecile.app/live/08552895.m3u8"
                         }
                       ]
                     }
@@ -175,56 +175,6 @@
         },
         {
           "id": "CO LA TV-190000",
-          "name": "⚽ 19:00 | CLB NEC Nijmegen vs Twente",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/d22de494a1ff648e90892c249c5aed12.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-190000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-190000",
-                  "name": "19:00 | CLB NEC Nijmegen vs Twente",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-190000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/14707124.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-190000",
           "name": "⚽ 19:00 | Liban vs Trung quốc",
           "type": "single",
           "display": "thumbnail-only",
@@ -274,8 +224,8 @@
           ]
         },
         {
-          "id": "CO LA TV-200000",
-          "name": "⚽ 20:00 | Real Sociedad vs Sevilla FC",
+          "id": "CO LA TV-190000",
+          "name": "⚽ 19:00 | CLB NEC Nijmegen vs Twente",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -283,7 +233,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/579db6e95905545973035e6eab8df2cd.png!w80",
+            "url": "https://img.cltvap.cc/football/team/d22de494a1ff648e90892c249c5aed12.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -297,15 +247,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-200000",
+              "id": "CO LA TV-190000",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-200000",
-                  "name": "20:00 | Real Sociedad vs Sevilla FC",
+                  "id": "CO LA TV-190000",
+                  "name": "19:00 | CLB NEC Nijmegen vs Twente",
                   "streams": [
                     {
-                      "id": "CO LA TV-200000",
+                      "id": "CO LA TV-190000",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -313,7 +263,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/08552895.m3u8"
+                          "url": "https://live05.wecile.app/live/14707124.m3u8"
                         }
                       ]
                     }
@@ -4364,6 +4314,56 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/78905744.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CO LA TV-143000",
+          "name": "⚽ 14:30 | Al-Adalah vs Al-Raed",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-143000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-143000",
+                  "name": "14:30 | Al-Adalah vs Al-Raed",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-143000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/07808742.m3u8"
                         }
                       ]
                     }

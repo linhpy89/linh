@@ -74,8 +74,8 @@
           ]
         },
         {
-          "id": "CO LA TV-123000",
-          "name": "⚽ 12:30 | Abha vs Al-Riyadh",
+          "id": "CO LA TV-144500",
+          "name": "⚽ 14:45 | Al Faisaly Harmah vs Al Khaleej",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -83,7 +83,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/c3b8d20e9dfa2c4e81773a78b673413d.png!w80",
+            "url": "https://img.cltvap.cc/football/team/4e9f55c1006ca24b2b535054a52187e8.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -97,15 +97,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-123000",
+              "id": "CO LA TV-144500",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-123000",
-                  "name": "12:30 | Abha vs Al-Riyadh",
+                  "id": "CO LA TV-144500",
+                  "name": "14:45 | Al Faisaly Harmah vs Al Khaleej",
                   "streams": [
                     {
-                      "id": "CO LA TV-123000",
+                      "id": "CO LA TV-144500",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -113,7 +113,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/16226575.m3u8"
+                          "url": "https://live05.wecile.app/live/41943555.m3u8"
                         }
                       ]
                     }
@@ -274,8 +274,8 @@
           ]
         },
         {
-          "id": "CO LA TV-144500",
-          "name": "⚽ 14:45 | Al Faisaly Harmah vs Al Khaleej",
+          "id": "CO LA TV-150000",
+          "name": "⚽ 15:00 | CLB Petrojet vs Pyramids",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -283,7 +283,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/4e9f55c1006ca24b2b535054a52187e8.png!w80",
+            "url": "https://img.cltvap.cc/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -297,15 +297,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-144500",
+              "id": "CO LA TV-150000",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-144500",
-                  "name": "14:45 | Al Faisaly Harmah vs Al Khaleej",
+                  "id": "CO LA TV-150000",
+                  "name": "15:00 | CLB Petrojet vs Pyramids",
                   "streams": [
                     {
-                      "id": "CO LA TV-144500",
+                      "id": "CO LA TV-150000",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -313,7 +313,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/41943555.m3u8"
+                          "url": "https://live05.wecile.app/live/16226575.m3u8"
                         }
                       ]
                     }
@@ -414,56 +414,6 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/75915087.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-150000",
-          "name": "⚽ 15:00 | CLB Petrojet vs Pyramids",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-150000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-150000",
-                  "name": "15:00 | CLB Petrojet vs Pyramids",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-150000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/16226575.m3u8"
                         }
                       ]
                     }
@@ -5014,6 +4964,56 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/88508431.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CO LA TV-063000",
+          "name": "⚽ 06:30 | Cairns Taipans vs Brisbane Bullets",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-063000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-063000",
+                  "name": "06:30 | Cairns Taipans vs Brisbane Bullets",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-063000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/82054853.m3u8"
                         }
                       ]
                     }
